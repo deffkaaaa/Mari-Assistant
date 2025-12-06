@@ -1,0 +1,20 @@
+//
+//  Localizable.strings
+//  VoiceHelper
+//
+//  Created by Марія on 24.11.2025.
+//
+"language_ukrainian" = "Українська";
+"language_english" = "Англійська";
+
+"main_title_idle" = "Чим я можу Вам допомогти?";
+"main_title_listening" = "Слухаю…";
+"main_title_processing" = "Зачекайте, триває обробка запиту…";
+"main_title_result" = "Результат виконання запиту";
+"main_title_error" = "Помилка виконання запиту";
+
+"main_error_default" = "Сталася невідома помилка";
+
+"button_settings" = "Налаштування";
+"button_language" = "Мова";
+
